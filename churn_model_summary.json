@@ -1,0 +1,14 @@
+{
+  "selected_model": "RandomForest + ordinal SubscriptionType",
+  "validation_threshold_max_f1": 0.1,
+  "test_metrics": {
+    "Accuracy": 0.197,
+    "Precision": 0.197,
+    "Recall": 1.0,
+    "F1": 0.329156223893066,
+    "ROC_AUC": 0.5065411433014521,
+    "PR_AUC": 0.20123359756265324
+  },
+  "test_customers": 2000,
+  "overall_synthetic_churn_rate": 0.1972
+}
