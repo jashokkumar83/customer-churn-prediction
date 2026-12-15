@@ -129,8 +129,8 @@ Keep the notebook and dataset in the same working directory:
 
 ```text
 customer-churn-prediction/
-├── customer_churn_analysis_with_stratified_split_and_resampling.ipynb
-├── synthetic_customer_churn_1000.csv
+├── Task 1 Customer Churn Analysis.ipynb
+├── customer_churn_dataset.csv.csv
 ├── README.md
 └── (generated output files)
 ```
