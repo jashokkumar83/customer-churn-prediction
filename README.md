@@ -179,7 +179,7 @@ After a successful run, the notebook creates:
 | File | Description |
 |---|---|
 | `customer_churn_predictions.csv` | Customer-level churn probability, predicted class, and Low/Medium/High risk segment |
-| `churn_model_summary.json` | Selected model, validation-selected threshold, test metrics, test-set size, and overall synthetic churn rate |
+| `churn_model_summary.json` | Selected model, validation-selected threshold, test metrics, test-set size, and overall churn rate |
 
 The notebook also displays EDA charts, model-comparison metrics, evaluation curves, a confusion matrix, permutation feature importance, and customer-segment summaries.
 
@@ -193,7 +193,7 @@ The notebook also displays EDA charts, model-comparison metrics, evaluation curv
 
 ## 11. Git guidance
 
-A `.gitignore` file can exclude local-only files such as virtual environments, Python cache, notebook checkpoints, logs, and generated model artifacts. Keep the notebook, source code, README, requirements file, and the synthetic CSV in Git if they are needed to reproduce the project.
+A `.gitignore` file can exclude local-only files such as virtual environments, Python cache, notebook checkpoints, logs, and generated model artifacts. Keep the notebook, source code, README, requirements file, and the CSV in Git if they are needed to reproduce the project.
 
 Example commands:
 
