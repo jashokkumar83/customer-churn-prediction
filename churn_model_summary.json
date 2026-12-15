@@ -1,5 +1,5 @@
 {
-  "selected_model": "RandomForest + ordinal SubscriptionType",
+  "selected_model": "RandomForest + ordinal + Original (no resampling)",
   "validation_threshold_max_f1": 0.1,
   "test_metrics": {
     "Accuracy": 0.197,
